@@ -1,0 +1,4 @@
+db_advanced/
+db_simple/
+__pycache__/
+*.pyc
